@@ -1,5 +1,8 @@
 # Save Retry Changelog
 
+## 1.0.4
+* Updated for Geode 6.1.0 and Geometry Dash 2.2091.
+
 ## 1.0.5
 * Updated for Geode 5.0.0.
 
